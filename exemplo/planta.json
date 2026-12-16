@@ -1,0 +1,10 @@
+{
+  "nome": "Planta de exemplo (fictícia)",
+  "capacidade_t_dia": 120,
+  "dias": 365,
+  "eficiencia": 0.92,
+  "energia_mwh_por_t": 1.8,
+  "intensidade_kg_mwh": 45,
+  "vazamento_pct": 0.4,
+  "incerteza_pct": 12
+}
